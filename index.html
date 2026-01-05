@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNOWZA HOPE FOUNDATION | Caring for Uganda's Unhelped Children</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header/Navigation */
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: #ff6b35;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            padding: 5px 0;
+        }
+        
+        nav ul li a:hover {
+            color: #ff6b35;
+            border-bottom: 2px solid #ff6b35;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin-bottom: 60px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            line-height: 1.8;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: #ff6b35;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s;
+            border: 2px solid #ff6b35;
+        }
+        
+        .btn:hover {
+            background: transparent;
+            color: #ff6b35;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn-secondary {
+            background: #2a9d8f;
+            border-color: #2a9d8f;
+        }
+        
+        .btn-secondary:hover {
+            background: transparent;
+            color: #2a9d8f;
+        }
+        
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2a5298;
+            font-size: 2.5rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: #ff6b35;
+        }
+        
+        /* About Section */
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 50px;
+            margin: 60px auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 30px;
+        }
+        
+        .contact-info h3 {
+            color: #2a5298;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-left: 4px solid #ff6b35;
+            padding-left: 15px;
+        }
+        
+        .contact-info ul {
+            list-style: none;
+        }
+        
+        .contact-info li {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+        
+        /* WhatsApp Contact Button */
+        .whatsapp-contact-btn {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: all 0.3s;
+            border: none;
+            font-size: 15px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-contact-btn:hover {
+            background: linear-gradient(135deg, #128C7E, #075E54);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-contact-btn img {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+            filter: brightness(0) invert(1);
+        }
+        
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 60px 20px 30px;
+            margin-top: 60px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h3 {
+            color: #ff6b35;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+        
+        .footer-section p, .footer-section li {
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #34495e;
+            font-size: 0.9rem;
+            color: #bdc3c7;
+        }
+        
+        .footer-bottom a {
+            color: #ff6b35;
+            text-decoration: none;
+        }
+        
+        /* Subscribe Form */
+        .subscribe-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .subscribe-form input {
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        
+        .subscribe-form button {
+            padding: 12px;
+            background: #ff6b35;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .subscribe-form button:hover {
+            background: #e55a2b;
+        }
+        
+        /* Progress Bars */
+        .progress-container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 40px 0;
+        }
+        
+        .progress-item {
+            margin-bottom: 25px;
+        }
+        
+        .progress-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .progress-bar {
+            height: 20px;
+            background: #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #2a9d8f, #2a5298);
+            border-radius: 10px;
+            transition: width 1s ease-in-out;
+        }
+        
+        /* Four Pillars */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .pillar-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .pillar-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pillar-card h3 {
+            color: #2a5298;
+            margin-bottom: 15px;
+        }
+        
+        /* Programs Section */
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .program-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .program-card h3 {
+            color: #2a5298;
+            margin-bottom: 15px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 15px;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 10px;
+            }
+            
+            .contact-section {
+                padding: 30px;
+            }
+            
+            .btn {
+                padding: 12px 24px;
+                font-size: 14px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 60px 20px;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">KNOWZA<span>HOPE</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#mission">Mission</a></li>
+                    <li><a href="#progress">Progress</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#donate">Donate</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Caring for Uganda's Unhelped Children</h1>
+            <p>KNOWZA HOPE FOUNDATION is dedicated to providing food, clothing, education, and housing to vulnerable children in Pallisa District, Uganda. Join us in creating a brighter future for every child.</p>
+            <div class="cta-buttons">
+                <a href="#donate" class="btn">DONATE NOW</a>
+                <a href="#progress" class="btn btn-secondary">SEE OUR PROGRESS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container" id="about">
+        <h2 class="section-title">About KNOWZA HOPE FOUNDATION</h2>
+        <div class="about-content">
+            <p>Providing hope and opportunities to Uganda's most vulnerable children through comprehensive care and support.</p>
+            <p>Founded in 2023, KNOWZA HOPE FOUNDATION emerged from a deep concern for the countless unhelped children in Uganda who lack access to basic necessities. Our foundation is built on the belief that every child deserves a chance to thrive, regardless of their circumstances.</p>
+            <p>We have chosen to start our work in Pallisa District, Eastern Uganda, where many children face significant challenges including poverty, malnutrition, and limited access to education. Our foundation aims to be a beacon of hope in this community.</p>
+            <p>Our name "KNOWZA" represents our dual focus: providing KNOWledge through education and showing that we care and kNOw their needs through our comprehensive support programs.</p>
+            <a href="#contact" class="btn" style="margin-top: 30px;">GET INVOLVED</a>
+        </div>
+    </section>
+
+    <!-- Progress Section -->
+    <section class="container" id="progress">
+        <h2 class="section-title">Our Current Accommodation Project</h2>
+        <p style="text-align: center; margin-bottom: 30px; font-size: 1.1rem;">See the progress of our children's accommodation facility currently under construction in Pallisa District.</p>
+        
+        <div class="progress-container">
+            <h3 style="text-align: center; color: #2a5298; margin-bottom: 30px;">Building Hope - Our Children's Home</h3>
+            <p style="text-align: center; margin-bottom: 30px;">This facility is designed to provide safe, secure housing for 50 vulnerable children who currently have no place to call home.</p>
+            
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Foundation Work</span>
+                    <span>70%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 70%;"></div>
+                </div>
+            </div>
+            
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Walls Construction</span>
+                    <span>50%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 50%;"></div>
+                </div>
+            </div>
+            
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Roof Installation</span>
+                    <span>30%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 30%;"></div>
+                </div>
+            </div>
+            
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Interior Finishing</span>
+                    <span>20%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 20%;"></div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#donate" class="btn">HELP COMPLETE THIS PROJECT</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="container" id="mission">
+        <h2 class="section-title">Our Mission & Vision</h2>
+        
+        <div class="pillars-grid" style="max-width: 800px; margin: 0 auto;">
+            <div class="pillar-card">
+                <h3>Our Mission</h3>
+                <p>To provide comprehensive care for unhelped children in Uganda by ensuring access to nutritious food, proper clothing, quality education, and safe housing, thereby restoring hope and dignity to the most vulnerable members of our society.</p>
+            </div>
+            
+            <div class="pillar-card">
+                <h3>Our Vision</h3>
+                <p>A Uganda where every child, regardless of their background or circumstances, has their basic needs met and the opportunity to reach their full potential through education and holistic support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Four Pillars -->
+    <section class="container">
+        <h2 class="section-title">Our Four Pillars of Support</h2>
+        
+        <div class="pillars-grid">
+            <div class="pillar-card">
+                <h3>Food & Nutrition</h3>
+                <p>Providing daily nutritious meals and addressing malnutrition among vulnerable children to support their physical and cognitive development.</p>
+            </div>
+            
+            <div class="pillar-card">
+                <h3>Clothing</h3>
+                <p>Ensuring children have appropriate clothing for school, weather protection, and maintaining their dignity with clean, proper attire.</p>
+            </div>
+            
+            <div class="pillar-card">
+                <h3>Education</h3>
+                <p>Supporting school fees, supplies, uniforms, and after-school programs to ensure every child has access to quality education.</p>
+            </div>
+            
+            <div class="pillar-card">
+                <h3>Housing & Shelter</h3>
+                <p>Providing safe, secure living environments for orphaned and homeless children, and supporting family homes to prevent child separation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="container" id="programs">
+        <h2 class="section-title">Our Programs</h2>
+        
+        <div class="programs-grid">
+            <div class="program-card">
+                <h3>Education Program</h3>
+                <p>Providing school fees, uniforms, books, and supplies to keep vulnerable children in school and learning effectively.</p>
+                <a href="#donate" class="btn" style="margin-top: 20px; display: inline-block;">SUPPORT EDUCATION</a>
+            </div>
+            
+            <div class="program-card">
+                <h3>Daily Nutrition Program</h3>
+                <p>Offering daily nutritious meals at our community centers and supporting families with food supplies for weekends.</p>
+                <a href="#donate" class="btn" style="margin-top: 20px; display: inline-block;">FEED A CHILD</a>
+            </div>
+            
+            <div class="program-card">
+                <h3>Accommodation Project</h3>
+                <p>Building and maintaining safe housing for homeless children at our Pallisa facility.</p>
+                <a href="#progress" class="btn" style="margin-top: 20px; display: inline-block;">VIEW PROJECT</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section class="container" id="donate" style="background: linear-gradient(135deg, #2a5298, #1e3c72); color: white; border-radius: 15px; padding: 50px; text-align: center;">
+        <h2 class="section-title" style="color: white;">Help Complete Our Children's Home</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">Your donation will directly help us finish the accommodation facility in Pallisa District. Every contribution brings us closer to providing a safe home for vulnerable children.</p>
+        
+        <div style="max-width: 500px; margin: 40px auto; background: white; padding: 30px; border-radius: 10px; color: #333;">
+            <h3 style="color: #2a5298; margin-bottom: 20px;">Make a Donation</h3>
+            <input type="number" placeholder="Enter custom amount ($)" style="width: 100%; padding: 15px; margin-bottom: 20px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px;">
+            <button style="width: 100%; padding: 15px; background: #ff6b35; color: white; border: none; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer;">CHOOSE DONATION METHOD</button>
+            <p style="margin-top: 20px; font-size: 0.9rem; color: #666;">100% of construction donations go directly to completing the accommodation facility. Thank you for helping us build hope!</p>
+        </div>
+    </section>
+
+    <!-- Contact Section (UPDATED WITH WHATSAPP) -->
+    <section class="container contact-section" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p style="text-align: center; margin-bottom: 40px; font-size: 1.1rem;">Contact us for more information or to get involved with our work</p>
+        
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p><strong>KNOWZA HOPE FOUNDATION</strong><br>
+                Pallisa Town, Pallisa District<br>
+                Eastern Region, Uganda</p>
+                
+                <h3>Phone & WhatsApp</h3>
+                <ul>
+                    <li>
+                        <strong>Primary Contact:</strong> +256 772 355 982<br>
+                        <a href="https://wa.me/256772355982" class="whatsapp-contact-btn" target="_blank" rel="noopener">
+                            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+                            💬 Chat on WhatsApp
+                        </a>
+                    </li>
+                    
+                    <li><strong>Airtel (Voice calls):</strong> +256 703 346 083</li>
+                    <li><strong>International:</strong> +256 772 355 982</li>
+                </ul>
+                
+                <h3>Email</h3>
+                <ul>
+                    <li><strong>General:</strong> info@knowzahope.org</li>
+                    <li><strong>Donations:</strong> donations@knowzahope.org</li>
+                </ul>
+            </div>
+            
+            <div class="contact-info">
+                <h3>Bank Details</h3>
+                <ul>
+                    <li><strong>DTB Account (USD):</strong> 0227496002</li>
+                    <li><strong>DTB Account (UGX):</strong> 0227496001</li>
+                    <li><strong>Account Name:</strong> KNOWZA GROUP LTD</li>
+                </ul>
+                
+                <h3>Office Hours</h3>
+                <ul>
+                    <li><strong>Monday - Friday:</strong> 8:00 AM - 5:00 PM EAT</li>
+                    <li><strong>Saturday:</strong> 9:00 AM - 1:00 PM EAT</li>
+                </ul>
+                
+                <h3>Mobile Money</h3>
+                <ul>
+                    <li><strong>MTN:</strong> +256 772 355 982</li>
+                    <li><strong>Airtel:</strong> +256 703 346 083</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (UPDATED WITH WHATSAPP) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>KNOWZA HOPE FOUNDATION</h3>
+                    <p>A registered non-profit organization in Uganda dedicated to caring for unhelped children through food, clothing, education, and housing support.</p>
+                    <p><strong>Pallisa, Uganda</strong></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <ul>
+                        <li><strong>WhatsApp:</strong> 
+                            <a href="https://wa.me/256772355982" style="color: #25D366; text-decoration: none; font-weight: bold;">
+                                +256 772 355 982
+                            </a>
+                        </li>
+                        <li><strong>Phone:</strong> +256 772 355 982</li>
+                        <li><strong>Email:</strong> info@knowzahope.org</li>
+                        <li><strong>Bank:</strong> DTB Uganda</li>
+                        <li><strong>USD:</strong> 0227496002</li>
+                        <li><strong>UGX:</strong> 0227496001</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Our Work</h3>
+                    <p>Subscribe for project updates and news about our work with children in Uganda.</p>
+                    <div class="subscribe-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">SUBSCRIBE</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 KNOWZA HOPE FOUNDATION - Pallisa, Uganda. All Rights Reserved. | 
+                   <a href="#privacy">Privacy Policy</a> | 
+                   <a href="#terms">Terms of Service</a>
+                </p>
+                <p style="margin-top: 10px;">
+                    <strong>Bank:</strong> Diamond Trust Bank | 
+                    <strong>Accounts:</strong> KNOWZA GROUP LTD | 
+                    <strong>USD:</strong> 0227496002 | 
+                    <strong>UGX:</strong> 0227496001
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== FLOATING WHATSAPP WIDGET ========== -->
+    <div class="whatsapp-widget" id="whatsappWidget">
+        <div class="whatsapp-header" onclick="toggleWhatsAppChat()">
+            <span>💬 Chat with Us</span>
+            <span class="whatsapp-toggle">−</span>
+        </div>
+        <div class="whatsapp-body" id="whatsappBody">
+            <p><strong>Hello from KNOWZA! 👋</strong></p>
+            <p>Need help or want to learn more about our work with children in Uganda? Chat with us directly on WhatsApp.</p>
+            <a href="https://wa.me/256772355982" class="whatsapp-btn" target="_blank" rel="noopener">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" width="24" height="24">
+                Start WhatsApp Chat
+            </a>
+            <p class="whatsapp-note">
+                <small>We typically reply within 24 hours. Available Mon-Fri: 8AM-5PM EAT</small>
+            </p>
+        </div>
+    </div>
+
+    <style>
+        /* WhatsApp Widget Styles */
+        .whatsapp-widget {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 320px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            z-index: 9999;
+            overflow: hidden;
+            border: 2px solid #25D366;
+            animation: fadeInUp 0.5s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .whatsapp-header {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            padding: 14px 18px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 15px;
+            transition: background 0.3s;
+        }
+        
+        .whatsapp-header:hover {
+            background: linear-gradient(135deg, #128C7E, #075E54);
+        }
+        
+        .whatsapp-body {
+            padding: 22px;
+            display: block;
+            background: #ffffff;
+            border-top: 1px solid #eaeaea;
+        }
+        
+        .whatsapp-body.hidden {
+            display: none;
+        }
+        
+        .whatsapp-body p {
+            margin-bottom: 12px;
+            line-height: 1.5;
+            color: #333;
+        }
+        
+        .whatsapp-body p:first-child {
+            color: #25D366;
+            font-size: 16px;
+        }
+        
+        .whatsapp-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            padding: 14px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 18px 0;
+            transition: all 0.3s ease;
+            border: none;
+            font-size: 15px;
+            text-align: center;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-btn:hover {
+            background: linear-gradient(135deg, #128C7E, #075E54);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .whatsapp-btn img {
+            width: 22px;
+            height: 22px;
+            margin-right: 12px;
+            filter: brightness(0) invert(1);
+        }
+        
+        .whatsapp-note {
+            color: #666;
+            font-size: 12px;
+            text-align: center;
+            margin-top: 15px;
+            line-height: 1.4;
+            padding-top: 10px;
+            border-top: 1px dashed #ddd;
+        }
+        
+        .whatsapp-toggle {
+            font-weight: bold;
+            font-size: 18px;
+            line-height: 1;
+        }
+        
+        /* Make sure it shows on mobile */
+        @media (max-width: 768px) {
+            .whatsapp-widget {
+                width: 290px;
+                right: 15px;
+                bottom: 15px;
+                border-radius: 10px;
+            }
+            
+            .whatsapp-header {
+                padding: 12px 15px;
+                font-size: 14px;
+            }
+            
+            .whatsapp-body {
+                padding: 18px;
+            }
+            
+            .whatsapp-btn {
+                padding: 12px 20px;
+                font-size: 14px;
+            }
+            
+            .whatsapp-btn img {
+                width: 20px;
+                height: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .whatsapp-widget {
+                width: 260px;
+                right: 10px;
+                bottom: 10px;
+            }
+            
+            .whatsapp-header {
+                padding: 10px 12px;
+                font-size: 13px;
+            }
+            
+            .whatsapp-body {
+                padding: 15px;
+            }
+            
+            .whatsapp-btn {
+                padding: 11px 18px;
+                font-size: 13px;
+            }
+        }
+        
+        /* Print mode - hide widget */
+        @media print {
+            .whatsapp-widget {
+                display: none !important;
+            }
+        }
+    </style>
+
+    <script>
+        // WhatsApp Widget Functionality
+        function toggleWhatsAppChat() {
+            const body = document.getElementById('whatsappBody');
+            const toggle = document.querySelector('.whatsapp-toggle');
+            if (!body || !toggle) return;
+            
+            if (body.classList.contains('hidden')) {
+                body.classList.remove('hidden');
+                toggle.textContent = '−';
+            } else {
+                body.classList.add('hidden');
+                toggle.textContent = '+';
+            }
+        }
+        
+        // Auto-hide after 20 seconds
+        let whatsappTimer;
+        const widget = document.getElementById('whatsappWidget');
+        
+        if (widget) {
+            // Initialize widget as expanded on first visit
+            const hasSeenWidget = sessionStorage.getItem('knowza_whatsapp_seen');
+            if (!hasSeenWidget) {
+                setTimeout(() => {
+                    const body = document.getElementById('whatsappBody');
+                    const toggle = document.querySelector('.whatsapp-toggle');
+                    if (body && toggle) {
+                        body.classList.remove('hidden');
+                        toggle.textContent = '−';
+                        sessionStorage.setItem('knowza_whatsapp_seen', 'true');
+                    }
+                }, 3000);
+            }
+            
+            // Pause auto-hide when hovering
+            widget.addEventListener('mouseenter', function() {
+                clearTimeout(whatsappTimer);
+            });
+            
+            widget.addEventListener('mouseleave', function() {
+                whatsappTimer = setTimeout(function() {
+                    const body = document.getElementById('whatsappBody');
+                    const toggle = document.querySelector('.whatsapp-toggle');
+                    if (body && toggle && !body.classList.contains('hidden')) {
+                        body.classList.add('hidden');
+                        toggle.textContent = '+';
+                    }
+                }, 20000);
+            });
+            
+            // Close widget when clicking outside (on mobile/touch devices)
+            document.addEventListener('click', function(event) {
+                if (!widget.contains(event.target) && window.innerWidth <= 768) {
+                    const body = document.getElementById('whatsappBody');
+                    const toggle = document.querySelector('.whatsapp-toggle');
+                    if (body && toggle && !body.classList.contains('hidden')) {
+                        body.classList.add('hidden');
+                        toggle.textContent = '+';
+                    }
+                }
+            });
+        }
+        
+        // Handle page visibility changes
+        document.addEventListener('visibilitychange', function() {
+            if (document.hidden) {
+                clearTimeout(whatsappTimer);
+            }
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
